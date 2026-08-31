@@ -19,3 +19,4 @@ venv/
 # OS/에디터
 .DS_Store
 .vscode/
+model_output/
